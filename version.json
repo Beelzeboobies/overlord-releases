@@ -1,11 +1,11 @@
 {
-  "mac_version": "2.106",
+  "mac_version": "2.107",
   "windows_version": "3.98",
   "download_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord.zip",
   "windows_download_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-win.zip",
   "windows_installer_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-Setup-3.98.exe",
-  "notes": "Replying to a ticket that has no assignee now assigns it to you (tickets with an assignee are never taken over), and the Tickets list shows \"You\" on your tickets. Fixed attaching a document to a profile failing with \"connection_error\" when the connection dropped briefly. Tracks with the same name are told apart by ISRC or date, and long-coded file names now show as On Profile.",
-  "version": "2.106",
-  "mac_notes": "Replying to a ticket that has no assignee now assigns it to you (tickets with an assignee are never taken over), and the Tickets list shows \"You\" on your tickets. Fixed attaching a document to a profile failing with \"connection_error\" when the connection dropped briefly. Tracks with the same name are told apart by ISRC or date, and long-coded file names now show as On Profile.",
+  "notes": "Mass Upload Review now works like the Freecords web admin, with each artist's songs listed for review and a Bulk Deny. Ban and Deny All AI there now ask you to confirm. ACR and SubmitHub can have keyboard shortcuts, and there is a new Missing credits deny reason plus your own quick deny reasons.",
+  "version": "2.107",
+  "mac_notes": "Mass Upload Review now works like the Freecords web admin, with each artist's songs listed for review and a Bulk Deny. Ban and Deny All AI there now ask you to confirm. ACR and SubmitHub can have keyboard shortcuts, and there is a new Missing credits deny reason plus your own quick deny reasons.",
   "windows_notes": "Mass Upload Review now lists each artist's songs for review, with Critical/Watchlist, risk, account age and Bulk Deny; ACR and SubmitHub runs can have hotkeys; new Missing credits deny reason and your own quick deny reasons."
 }
