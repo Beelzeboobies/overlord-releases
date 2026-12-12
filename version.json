@@ -1,11 +1,11 @@
 {
   "mac_version": "2.107",
-  "windows_version": "3.98",
+  "windows_version": "3.99",
   "download_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord.zip",
   "windows_download_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-win.zip",
-  "windows_installer_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-Setup-3.98.exe",
+  "windows_installer_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-Setup-3.99.exe",
   "notes": "Mass Upload Review now works like the Freecords web admin, with each artist's songs listed for review and a Bulk Deny. Ban and Deny All AI there now ask you to confirm. ACR and SubmitHub can have keyboard shortcuts, and there is a new Missing credits deny reason plus your own quick deny reasons.",
   "version": "2.107",
   "mac_notes": "Mass Upload Review now works like the Freecords web admin, with each artist's songs listed for review and a Bulk Deny. Ban and Deny All AI there now ask you to confirm. ACR and SubmitHub can have keyboard shortcuts, and there is a new Missing credits deny reason plus your own quick deny reasons.",
-  "windows_notes": "Mass Upload Review now lists each artist's songs for review, with Critical/Watchlist, risk, account age and Bulk Deny; ACR and SubmitHub runs can have hotkeys; new Missing credits deny reason and your own quick deny reasons."
+  "windows_notes": "ACRCloud and Shazam matches now have clickable lookup links; sending mail copes with a dropped server connection and says whether the email went out."
 }
