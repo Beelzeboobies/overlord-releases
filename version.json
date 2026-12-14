@@ -1,11 +1,11 @@
 {
-  "mac_version": "2.108",
+  "mac_version": "2.109",
   "windows_version": "3.99",
   "download_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord.zip",
   "windows_download_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-win.zip",
   "windows_installer_url": "https://github.com/Beelzeboobies/overlord-releases/raw/main/Overlord-Setup-3.99.exe",
-  "notes": "ACRCloud and Shazam matches now have lookup links and YouTube/SoundCloud search buttons. Sending an email or reply now retries if the mail server drops the connection while connecting, never resends a message that may already have gone, and says in plain words whether it went out.",
-  "version": "2.108",
-  "mac_notes": "ACRCloud and Shazam matches now have lookup links and YouTube/SoundCloud search buttons. Sending an email or reply now retries if the mail server drops the connection while connecting, never resends a message that may already have gone, and says in plain words whether it went out.",
+  "notes": "Claude reply drafts no longer start from another person's profile: the app no longer comes with a built-in About Me.",
+  "version": "2.109",
+  "mac_notes": "Claude reply drafts no longer start from another person's profile: the app no longer comes with a built-in About Me.",
   "windows_notes": "ACRCloud and Shazam matches now have clickable lookup links; sending mail copes with a dropped server connection and says whether the email went out."
 }
